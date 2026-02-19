@@ -1,0 +1,16 @@
+C:\Users\EL HADJI NIANG\source\repos\TestAlfic\TestAlfic\bin\Debug\net5.0\TestAlfic.exe
+C:\Users\EL HADJI NIANG\source\repos\TestAlfic\TestAlfic\bin\Debug\net5.0\TestAlfic.deps.json
+C:\Users\EL HADJI NIANG\source\repos\TestAlfic\TestAlfic\bin\Debug\net5.0\TestAlfic.runtimeconfig.json
+C:\Users\EL HADJI NIANG\source\repos\TestAlfic\TestAlfic\bin\Debug\net5.0\TestAlfic.runtimeconfig.dev.json
+C:\Users\EL HADJI NIANG\source\repos\TestAlfic\TestAlfic\bin\Debug\net5.0\TestAlfic.dll
+C:\Users\EL HADJI NIANG\source\repos\TestAlfic\TestAlfic\bin\Debug\net5.0\ref\TestAlfic.dll
+C:\Users\EL HADJI NIANG\source\repos\TestAlfic\TestAlfic\bin\Debug\net5.0\TestAlfic.pdb
+C:\Users\EL HADJI NIANG\source\repos\TestAlfic\TestAlfic\obj\Debug\net5.0\TestAlfic.csproj.AssemblyReference.cache
+C:\Users\EL HADJI NIANG\source\repos\TestAlfic\TestAlfic\obj\Debug\net5.0\TestAlfic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\EL HADJI NIANG\source\repos\TestAlfic\TestAlfic\obj\Debug\net5.0\TestAlfic.AssemblyInfoInputs.cache
+C:\Users\EL HADJI NIANG\source\repos\TestAlfic\TestAlfic\obj\Debug\net5.0\TestAlfic.AssemblyInfo.cs
+C:\Users\EL HADJI NIANG\source\repos\TestAlfic\TestAlfic\obj\Debug\net5.0\TestAlfic.csproj.CoreCompileInputs.cache
+C:\Users\EL HADJI NIANG\source\repos\TestAlfic\TestAlfic\obj\Debug\net5.0\TestAlfic.dll
+C:\Users\EL HADJI NIANG\source\repos\TestAlfic\TestAlfic\obj\Debug\net5.0\ref\TestAlfic.dll
+C:\Users\EL HADJI NIANG\source\repos\TestAlfic\TestAlfic\obj\Debug\net5.0\TestAlfic.pdb
+C:\Users\EL HADJI NIANG\source\repos\TestAlfic\TestAlfic\obj\Debug\net5.0\TestAlfic.genruntimeconfig.cache
